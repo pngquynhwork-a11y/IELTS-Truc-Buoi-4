@@ -1,0 +1,984 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>IELTS Speaking Lab – Unit 1.2: Part 1 Idea Expansion (A.R.E.A)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --primary: #1a365d;
+    --primary-light: #2b6cb0;
+    --secondary: #9c4221;
+    --bg-page: #f7f9fc;
+    --bg-card: #ffffff;
+    --text-main: #1a202c;
+    --text-muted: #4a5568;
+    --border: #cbd5e0;
+    --a-bg: #ebf8ff; --a-border: #3182ce; --a-text: #2c5282;
+    --r-bg: #f0fff4; --r-border: #38a169; --r-text: #22543d;
+    --e-bg: #fffaf0; --e-border: #dd6b20; --e-text: #9c4221;
+    --alt-bg: #faf5ff; --alt-border: #805ad5; --alt-text: #553c9a;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  body {
+    margin: 0;
+    padding: 0;
+    font-family: "Google Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+    background-color: var(--bg-page);
+    color: var(--text-main);
+    font-size: 24px;
+    line-height: 1.55;
+  }
+
+  /* Header */
+  header {
+    background-color: var(--primary);
+    color: #ffffff;
+    padding: 20px 32px;
+    border-bottom: 5px solid var(--secondary);
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+  }
+
+  header h1 {
+    margin: 0;
+    font-size: 1.35em;
+  }
+
+  header p {
+    margin: 6px 0 0 0;
+    font-size: 0.78em;
+    color: #e2e8f0;
+  }
+
+  .student-tag {
+    background: rgba(255,255,255,0.12);
+    padding: 8px 16px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 0.85em;
+  }
+
+  .student-tag input {
+    font-family: "Google Sans", sans-serif;
+    font-size: 0.9em;
+    padding: 6px 12px;
+    border-radius: 6px;
+    border: 1px solid #a0aec0;
+    width: 240px;
+  }
+
+  /* Navigation Steps */
+  .step-nav {
+    background-color: #edf2f7;
+    padding: 0 32px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .step-btn {
+    font-family: "Google Sans", sans-serif;
+    font-size: 0.9em;
+    font-weight: bold;
+    padding: 14px 22px;
+    border: none;
+    background: transparent;
+    color: var(--text-muted);
+    cursor: pointer;
+    border-bottom: 4px solid transparent;
+    transition: all 0.2s;
+  }
+
+  .step-btn:hover {
+    background-color: #e2e8f0;
+    color: var(--primary);
+  }
+
+  .step-btn.active {
+    background-color: #ffffff;
+    color: var(--primary);
+    border-bottom: 4px solid var(--secondary);
+  }
+
+  /* Main Layout */
+  main {
+    max-width: 1480px;
+    margin: 26px auto;
+    padding: 0 28px 70px 28px;
+  }
+
+  .step-section {
+    display: none;
+  }
+
+  .step-section.active {
+    display: block;
+  }
+
+  .intro-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-left: 6px solid var(--primary);
+    padding: 20px 26px;
+    border-radius: 8px;
+    margin-bottom: 24px;
+  }
+
+  .intro-card h2 {
+    margin: 0 0 8px 0;
+    color: var(--primary);
+    font-size: 1.2em;
+  }
+
+  .intro-card p {
+    margin: 0;
+    text-align: justify;
+  }
+
+  .card {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 24px 28px;
+    margin-bottom: 24px;
+  }
+
+  .card h3 {
+    margin: 0 0 14px 0;
+    color: var(--primary);
+    font-size: 1.12em;
+    border-bottom: 2px solid #e2e8f0;
+    padding-bottom: 8px;
+  }
+
+  /* Step 1: Comparison Grid */
+  .compare-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    margin-top: 14px;
+  }
+
+  @media (max-width: 960px) {
+    .compare-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  .option-card {
+    border: 2px solid #cbd5e0;
+    border-radius: 8px;
+    padding: 20px;
+    background: #f8fafc;
+    cursor: pointer;
+    transition: all 0.2s;
+  }
+
+  .option-card:hover {
+    border-color: var(--primary-light);
+    background: #ebf8ff;
+  }
+
+  .option-card.selected-best {
+    border-color: #2f855a;
+    background: #f0fff4;
+  }
+
+  .option-card.selected-weak {
+    border-color: #c53030;
+    background: #fff5f5;
+  }
+
+  .option-label {
+    font-weight: bold;
+    color: var(--primary);
+    margin-bottom: 8px;
+    display: block;
+  }
+
+  .option-quote {
+    font-style: italic;
+    text-align: justify;
+    margin: 0;
+  }
+
+  .analysis-reveal {
+    display: none;
+    margin-top: 18px;
+    padding: 18px 22px;
+    background: #fffaf0;
+    border-left: 5px solid var(--secondary);
+    border-radius: 6px;
+  }
+
+  .analysis-reveal p, .analysis-reveal li {
+    text-align: justify;
+    margin: 8px 0;
+  }
+
+  /* Step 2: Color-coded AREA tags */
+  .tag-a, .legend-a { background: var(--a-bg); border-bottom: 3px solid var(--a-border); color: var(--a-text); padding: 2px 6px; border-radius: 4px; }
+  .tag-r, .legend-r { background: var(--r-bg); border-bottom: 3px solid var(--r-border); color: var(--r-text); padding: 2px 6px; border-radius: 4px; }
+  .tag-e, .legend-e { background: var(--e-bg); border-bottom: 3px solid var(--e-border); color: var(--e-text); padding: 2px 6px; border-radius: 4px; }
+  .tag-alt, .legend-alt { background: var(--alt-bg); border-bottom: 3px solid var(--alt-border); color: var(--alt-text); padding: 2px 6px; border-radius: 4px; }
+
+  /* Interactive click-to-highlight inside Step 2 model answers */
+  .model-speech .area-seg {
+    cursor: pointer;
+    padding: 2px 5px;
+    border-radius: 4px;
+    border-bottom: 2px dashed #cbd5e0;
+    transition: all 0.2s ease;
+  }
+  .model-speech .area-seg:hover {
+    background-color: #edf2f7;
+  }
+  .model-speech .area-seg.revealed.seg-a {
+    background: var(--a-bg);
+    border-bottom: 3px solid var(--a-border);
+    color: var(--a-text);
+  }
+  .model-speech .area-seg.revealed.seg-r {
+    background: var(--r-bg);
+    border-bottom: 3px solid var(--r-border);
+    color: var(--r-text);
+  }
+  .model-speech .area-seg.revealed.seg-e {
+    background: var(--e-bg);
+    border-bottom: 3px solid var(--e-border);
+    color: var(--e-text);
+  }
+  .model-speech .area-seg.revealed.seg-alt {
+    background: var(--alt-bg);
+    border-bottom: 3px solid var(--alt-border);
+    color: var(--alt-text);
+  }
+  .seg-badge {
+    display: none;
+    font-size: 0.78em;
+    font-weight: bold;
+    margin-right: 4px;
+    padding: 1px 6px;
+    border-radius: 4px;
+    background: rgba(255,255,255,0.85);
+  }
+  .area-seg.revealed .seg-badge {
+    display: inline-block;
+  }
+  .step2-controls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 18px;
+  }
+
+  .legend-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin-bottom: 20px;
+    padding: 14px 18px;
+    background: #ffffff;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    font-size: 0.92em;
+    font-weight: bold;
+  }
+
+  .model-speech {
+    font-size: 1em;
+    background: #f8fafc;
+    padding: 18px 20px;
+    border-radius: 8px;
+    border: 1px solid #e2e8f0;
+    text-align: justify;
+    margin-bottom: 14px;
+  }
+
+  .breakdown-list {
+    margin: 10px 0 0 0;
+    padding-left: 28px;
+  }
+
+  .breakdown-list li {
+    margin-bottom: 8px;
+    text-align: justify;
+  }
+
+  /* Step 3: Tables */
+  table.area-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 14px 0;
+    font-size: 0.92em;
+  }
+
+  table.area-table th, table.area-table td {
+    border: 1px solid var(--border);
+    padding: 14px 16px;
+    text-align: left;
+    vertical-align: top;
+  }
+
+  table.area-table th {
+    background-color: var(--primary);
+    color: #ffffff;
+  }
+
+  table.area-table tr:nth-child(even) {
+    background-color: #f8fafc;
+  }
+
+  .vocab-pill {
+    display: inline-block;
+    background: #edf2f7;
+    border: 1px solid #cbd5e0;
+    padding: 6px 12px;
+    border-radius: 6px;
+    margin: 5px 6px 5px 0;
+    font-size: 0.9em;
+  }
+
+  /* Step 4: Practice Lab */
+  .filter-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 22px;
+  }
+
+  .filter-btn {
+    font-family: "Google Sans", sans-serif;
+    font-size: 0.9em;
+    font-weight: bold;
+    padding: 10px 20px;
+    border: 2px solid var(--primary);
+    background: #ffffff;
+    color: var(--primary);
+    border-radius: 6px;
+    cursor: pointer;
+  }
+
+  .filter-btn.active, .filter-btn:hover {
+    background: var(--primary);
+    color: #ffffff;
+  }
+
+  .q-practice-card {
+    background: #ffffff;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 22px 26px;
+    margin-bottom: 20px;
+  }
+
+  .q-header {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 12px;
+  }
+
+  .q-topic-tag {
+    font-size: 0.8em;
+    font-weight: bold;
+    padding: 4px 12px;
+    border-radius: 14px;
+    background: #ebf8ff;
+    color: var(--primary);
+    border: 1px solid #bee3f8;
+  }
+
+  .q-text {
+    font-size: 1.08em;
+    font-weight: bold;
+    color: var(--primary);
+    margin: 0 0 12px 0;
+  }
+
+  .cue-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 12px;
+    background: #f8fafc;
+    padding: 14px 16px;
+    border-radius: 6px;
+    border: 1px dashed #cbd5e0;
+    font-size: 0.92em;
+    margin-bottom: 14px;
+  }
+
+  .btn-toggle {
+    font-family: "Google Sans", sans-serif;
+    font-size: 0.9em;
+    font-weight: bold;
+    padding: 8px 18px;
+    background: #edf2f7;
+    color: var(--primary);
+    border: 1px solid #a0aec0;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-right: 10px;
+  }
+
+  .btn-toggle:hover {
+    background: #e2e8f0;
+  }
+
+  .sample-drawer {
+    display: none;
+    margin-top: 14px;
+    padding: 16px 20px;
+    background: #f0fff4;
+    border-left: 5px solid #38a169;
+    border-radius: 6px;
+  }
+
+  .sample-drawer p {
+    margin: 6px 0;
+    text-align: justify;
+  }
+
+  .checklist-box {
+    background: #fffaf0;
+    border: 1px solid #fbd38d;
+    border-radius: 8px;
+    padding: 20px 24px;
+    margin-top: 26px;
+  }
+
+  .checklist-box h3 {
+    margin: 0 0 14px 0;
+    color: var(--secondary);
+  }
+
+  .check-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    margin-bottom: 12px;
+    cursor: pointer;
+  }
+
+  .check-item input[type="checkbox"] {
+    width: 24px;
+    height: 24px;
+    margin-top: 6px;
+    flex-shrink: 0;
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div>
+    <h1>Unit 1.2: Speaking Lab – Part 1 Idea Expansion (Khung A.R.E.A)</h1>
+    <p>Complete IELTS Bands 5.0–6.5 (Unit 1 Speaking, p. 11 &amp; Speaking Ref, p. 100)</p>
+  </div>
+  <div class="student-tag">
+    <label for="stuName">Học viên:</label>
+    <input type="text" id="stuName" placeholder="Nhập tên học viên...">
+  </div>
+</header>
+
+<nav class="step-nav">
+  <button class="step-btn active" onclick="showStep('step1', this)">Bước 1: So sánh 2 câu trả lời</button>
+  <button class="step-btn" onclick="showStep('step2', this)">Bước 2: Phân tích Model Answers</button>
+  <button class="step-btn" onclick="showStep('step3', this)">Bước 3: Khung khai triển A.R.E.A</button>
+  <button class="step-btn" onclick="showStep('step4', this)">Bước 4: Thực hành 10 câu Part 1</button>
+</nav>
+
+<main>
+  <!-- ==================== BƯỚC 1: SO SÁNH 2 CÂU TRẢ LỜI ==================== -->
+  <section id="step1" class="step-section active">
+    <div class="intro-card">
+      <h2>Bước 1: So sánh trực tiếp 2 cách trả lời – Cách nào đạt Band cao hơn?</h2>
+      <p>Trong IELTS Speaking Part 1, giám khảo đánh giá khả năng <strong>mở rộng câu trả lời tự nhiên (3–4 câu)</strong>, từ vựng theo chủ đề, độ chính xác ngữ pháp (đặc biệt là thì động từ) và phát âm rõ ending sounds. Học viên hãy đọc 3 cặp câu trả lời cho các câu hỏi trong bài học hôm nay và <strong>bấm chọn câu trả lời có Band điểm cao hơn</strong> để xem phân tích.</p>
+    </div>
+
+    <!-- Cặp 1 (Câu 3 trong ảnh) -->
+    <div class="card">
+      <h3>Cặp 1 – Hometown (Câu 3): "What do you like about living here/there?"</h3>
+      <div class="compare-grid">
+        <div class="option-card" onclick="selectComparison('c1', 'A', this)">
+          <span class="option-label">Cách trả lời A</span>
+          <p class="option-quote">"I like the food there. The food is very delicious and cheap. Also, the people are friendly. Everyone in my hometown is nice to visitors. That's why I like living there."</p>
+        </div>
+        <div class="option-card" onclick="selectComparison('c1', 'B', this)">
+          <span class="option-label">Cách trả lời B</span>
+          <p class="option-quote">"What I love most about living there is definitely its laid-back pace of life. Unlike bustling metropolises, people there aren't always in a rush, so the atmosphere feels super relaxing. For instance, locals often gather at riverside cafés in the late afternoon just to unwind and chat. However, if I want more exciting nightlife, I still have to travel to a bigger city."</p>
+        </div>
+      </div>
+      <div class="analysis-reveal" id="rev_c1">
+        <p><strong>Kết luận: Cách trả lời B đạt Band 6.5–7.0 (cao hơn hẳn Cách A ~ Band 5.0).</strong></p>
+        <ul>
+          <li><strong>Fluency &amp; Coherence:</strong> Cách A lặp từ (<em>food, like, there</em>) và liệt kê ý rời rạc. Cách B triển khai mạch lạc đủ 4 bước: Trả lời trực diện &rarr; Giải thích lý do &rarr; Ví dụ cụ thể (<em>for instance</em>) &rarr; Góc nhìn đối lập (<em>however</em>).</li>
+          <li><strong>Lexical Resource:</strong> Cách A chỉ dùng tính từ cơ bản (<em>delicious, cheap, friendly, nice</em>). Cách B ghi điểm nhờ collocation tự nhiên: <em>laid-back pace of life, bustling metropolises, in a rush, unwind</em>.</li>
+          <li><strong>Grammatical Range:</strong> Cách B kết hợp mệnh đề danh ngữ (<em>What I love most...</em>), câu ghép với <em>so</em> và câu điều kiện loại 1 (<em>if I want..., I still have to...</em>).</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Cặp 2 (Câu 6 & 7 trong ảnh) -->
+    <div class="card">
+      <h3>Cặp 2 – Studies (Câu 7): "What do you like about your studies? Is there anything you dislike?"</h3>
+      <div class="compare-grid">
+        <div class="option-card" onclick="selectComparison('c2', 'A', this)">
+          <span class="option-label">Cách trả lời A</span>
+          <p class="option-quote">"What really appeals to me about my major is its practical nature, as we get to apply theory directly to real-world projects. For example, last semester my team designed a marketing campaign for a local business, which was super rewarding. On the flip side, I'm not particularly keen on the heavy workload during exam periods because I often have to pull all-nighters."</p>
+        </div>
+        <div class="option-card" onclick="selectComparison('c2', 'B', this)">
+          <span class="option-label">Cách trả lời B</span>
+          <p class="option-quote">"I like my major because it is very interesting and useful for my future job. My teachers are also kind. However, I dislike exams. There are too many exams and homework, so I feel very tired."</p>
+        </div>
+      </div>
+      <div class="analysis-reveal" id="rev_c2">
+        <p><strong>Kết luận: Cách trả lời A đạt Band 6.5+ (cao hơn Cách B ~ Band 5.0).</strong></p>
+        <ul>
+          <li><strong>Phối hợp thì linh hoạt:</strong> Cách A dùng Hiện tại đơn cho điểm yêu thích chung (<em>appeals, get to apply</em>), chuyển mượt sang Quá khứ đơn để kể trải nghiệm thực tế (<em>designed, was</em>) và dùng cụm chuyển ý <em>On the flip side</em> để trả lời vế 2 của câu hỏi.</li>
+          <li><strong>Từ vựng học thuật:</strong> <em>practical nature, real-world projects, rewarding, heavy workload, pull all-nighters</em>.</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Cặp 3 (Câu 9 & 10 trong ảnh) -->
+    <div class="card">
+      <h3>Cặp 3 – Travel (Câu 10): "What's your favourite form of travel? Why?"</h3>
+      <div class="compare-grid">
+        <div class="option-card" onclick="selectComparison('c3', 'A', this)">
+          <span class="option-label">Cách trả lời A</span>
+          <p class="option-quote">"I like travelling by motorbike best. Because it is very cheap and convenient. I can stop anywhere I want to take photos. I think riding a motorbike is very fun."</p>
+        </div>
+        <div class="option-card" onclick="selectComparison('c3', 'B', this)">
+          <span class="option-label">Cách trả lời B</span>
+          <p class="option-quote">"If I had to choose, I'd say travelling by train is my absolute favourite mode of transport. The main reason is that it's stress-free and lets me enjoy scenic landscapes along the way without worrying about traffic. For instance, taking the coastal train to Da Nang offers breathtaking ocean views right from your window. That said, if I'm on a tight schedule, I'll definitely opt for a flight instead."</p>
+        </div>
+      </div>
+      <div class="analysis-reveal" id="rev_c3">
+        <p><strong>Kết luận: Cách trả lời B đạt Band 6.5–7.0 (cao hơn Cách A ~ Band 4.5–5.0).</strong></p>
+        <ul>
+          <li><strong>Lỗi ngữ pháp trong Cách A:</strong> Tách mệnh đề <em>"Because it is very cheap..."</em> thành một câu đứng riêng (lỗi <em>fragment</em>) và lặp lại tính từ đơn giản (<em>cheap, convenient, fun</em>).</li>
+          <li><strong>Điểm mạnh của Cách B:</strong> Mở đầu bằng câu giả định lịch sự (<em>If I had to choose, I'd say...</em>), dùng từ vựng chính xác (<em>mode of transport, stress-free, scenic landscapes, breathtaking ocean views, on a tight schedule, opt for</em>).</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== BƯỚC 2: PHÂN TÍCH MODEL ANSWERS ==================== -->
+  <section id="step2" class="step-section">
+    <div class="intro-card">
+      <h2>Bước 2: Phân tích cấu trúc Model Answers (Bộ 10 câu hỏi trọng tâm)</h2>
+      <p><strong>Bấm trực tiếp vào từng câu trong đoạn văn mẫu bên dưới</strong> để làm sáng màu chức năng tương ứng theo khung A.R.E.A (bấm lại lần nữa để ẩn màu).</p>
+    </div>
+
+    <div class="legend-bar">
+      <span class="legend-a">[A] Answer – Trả lời trực tiếp</span>
+      <span class="legend-r">[R] Reason – Giải thích lý do</span>
+      <span class="legend-e">[E] Example – Ví dụ / Chi tiết cụ thể</span>
+      <span class="legend-alt">[Alt] Alternative – Góc nhìn đối lập / Giả định khác</span>
+    </div>
+
+    <div class="step2-controls">
+      <button class="btn-toggle" onclick="toggleAllModelColors(true)">Hiện tất cả màu phân tích</button>
+      <button class="btn-toggle" onclick="toggleAllModelColors(false)">Ẩn tất cả màu</button>
+    </div>
+
+    <!-- Model 1: Question 1 -->
+    <div class="card">
+      <h3>Model Answer 1 – Question 1: "Can you tell me a little bit about your home town / where you are from?"</h3>
+      <div class="model-speech">
+        <span class="area-seg seg-a" onclick="this.classList.toggle('revealed')"><span class="seg-badge">[A]</span>Well, I hail from Can Tho, which is the largest city in the Mekong Delta in southern Vietnam.</span>
+        <span class="area-seg seg-r" onclick="this.classList.toggle('revealed')"><span class="seg-badge">[R]</span>Because it's situated right along the Hau River, the city is well-known for its intricate network of canals, lush orchards, and laid-back atmosphere.</span>
+        <span class="area-seg seg-e" onclick="this.classList.toggle('revealed')"><span class="seg-badge">[E]</span>For example, Cai Rang Floating Market is a must-see spot where hundreds of wooden boats gather every morning to trade fresh tropical fruits.</span>
+        <span class="area-seg seg-alt" onclick="this.classList.toggle('revealed')"><span class="seg-badge">[Alt]</span>Although it's far quieter than a bustling metropolis like Ho Chi Minh City, it still has all the modern amenities you could ask for.</span>
+      </div>
+      <ul class="breakdown-list">
+        <li><strong>Từ vựng &amp; Cấu trúc:</strong> <em>hail from</em> (= come from), <em>intricate network of canals, lush orchards, must-see spot, bustling metropolis, modern amenities</em>.</li>
+      </ul>
+    </div>
+
+    <!-- Model 2: Question 2 -->
+    <div class="card">
+      <h3>Model Answer 2 – Question 2: "How long have you been living here/there?"</h3>
+      <div class="model-speech">
+        <span class="area-seg seg-a" onclick="this.classList.toggle('revealed')"><span class="seg-badge">[A]</span>I've been living there for my entire life, so that's over twenty years now.</span>
+        <span class="area-seg seg-r" onclick="this.classList.toggle('revealed')"><span class="seg-badge">[R]</span>The main reason I've stayed so long is that my whole family is based there, and it offers a really comfortable, affordable lifestyle.</span>
+        <span class="area-seg seg-e" onclick="this.classList.toggle('revealed')"><span class="seg-badge">[E]</span>In fact, I attended both high school and university right in the city centre, which meant I never had to worry about paying rent.</span>
+        <span class="area-seg seg-alt" onclick="this.classList.toggle('revealed')"><span class="seg-badge">[Alt]</span>Having said that, I did spend a few months studying abroad in Malaysia last year, which gave me a fresh perspective on living away from home.</span>
+      </div>
+      <ul class="breakdown-list">
+        <li><strong>Chia thì chuẩn xác (Complete IELTS p. 11 &amp; p. 100):</strong> Câu hỏi dùng <em>"How long have you been living..."</em> &rarr; Mở đầu trả lời bằng <strong>Present Perfect Continuous</strong> (<em>I've been living...</em>), sau đó chuyển sang <strong>Past Simple</strong> (<em>attended, had to, spent</em>) khi kể mốc thời gian đã qua.</li>
+      </ul>
+    </div>
+
+    <!-- Model 3: Question 5 -->
+    <div class="card">
+      <h3>Model Answer 3 – Question 5: "How do you get to school/college/work?"</h3>
+      <div class="model-speech">
+        <span class="area-seg seg-a" onclick="this.classList.toggle('revealed')"><span class="seg-badge">[A]</span>On a daily basis, I usually commute to work by motorbike, which is by far the most common mode of transport in Vietnam.</span>
+        <span class="area-seg seg-r" onclick="this.classList.toggle('revealed')"><span class="seg-badge">[R]</span>I prefer riding a scooter mainly because it's super flexible and allows me to weave through narrow streets easily.</span>
+        <span class="area-seg seg-e" onclick="this.classList.toggle('revealed')"><span class="seg-badge">[E]</span>Specifically, my daily commute only takes around fifteen minutes, and I can stop by a roadside coffee stall on the way.</span>
+        <span class="area-seg seg-alt" onclick="this.classList.toggle('revealed')"><span class="seg-badge">[Alt]</span>However, whenever it pours with rain during the wet season, I normally book a ride-hailing car instead to stay dry.</span>
+      </div>
+      <ul class="breakdown-list">
+        <li><strong>Từ vựng chủ đề giao thông:</strong> <em>on a daily basis, commute to work, mode of transport, flexible, daily commute, pours with rain, ride-hailing car</em>.</li>
+      </ul>
+    </div>
+
+    <!-- Model 4: Question 8 -->
+    <div class="card">
+      <h3>Model Answer 4 – Question 8: "Have you travelled to another country? (Which one?)"</h3>
+      <div class="model-speech">
+        <span class="area-seg seg-a" onclick="this.classList.toggle('revealed')"><span class="seg-badge">[A]</span>Yes, I have—I actually had the chance to visit Malaysia for an exchange programme a while back.</span>
+        <span class="area-seg seg-r" onclick="this.classList.toggle('revealed')"><span class="seg-badge">[R]</span>It was an unforgettable experience because I got to immerse myself in a multicultural environment and practise English every single day.</span>
+        <span class="area-seg seg-e" onclick="this.classList.toggle('revealed')"><span class="seg-badge">[E]</span>For instance, I explored Kuala Lumpur, tried authentic street food, and made close friends with students from all over Asia.</span>
+        <span class="area-seg seg-alt" onclick="this.classList.toggle('revealed')"><span class="seg-badge">[Alt]</span>Next on my bucket list is South Korea, as I've been learning Korean and would love to experience the culture firsthand.</span>
+      </div>
+      <ul class="breakdown-list">
+        <li><strong>Chiến thuật trả lời câu hỏi Yes/No + Follow-up (Complete IELTS p. 11):</strong> Bắt đầu bằng <strong>Present Perfect</strong> (<em>Yes, I have</em>) để xác nhận trải nghiệm, rồi lập tức chuyển sang <strong>Past Simple</strong> (<em>had, was, explored, tried, made</em>) khi kể chi tiết chuyến đi cụ thể.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ==================== BƯỚC 3: KHUNG KHAI TRIỂN A.R.E.A ==================== -->
+  <section id="step3" class="step-section">
+    <div class="intro-card">
+      <h2>Bước 3: Công thức Mở Rộng Câu Trả Lời Part 1 theo Khung A.R.E.A</h2>
+      <p>Khung <strong>A.R.E.A (Answer – Reason – Example – Alternative)</strong> giúp học viên duy trì độ dài lý tưởng <strong>3–4 câu (khoảng 25–35 giây)</strong> cho mọi câu hỏi Part 1 về chủ đề <em>Hometown, Living, Commuting, Studies &amp; Travel</em>.</p>
+    </div>
+
+    <div class="card">
+      <h3>1. Sơ đồ 4 bước triển khai A.R.E.A &amp; Ngân hàng Từ nối tự nhiên</h3>
+      <table class="area-table">
+        <thead>
+          <tr>
+            <th style="width:16%;">Thành phần</th>
+            <th style="width:28%;">Nhiệm vụ tư duy</th>
+            <th style="width:32%;">Từ nối / Cấu trúc mở đầu tự nhiên</th>
+            <th style="width:24%;">Thì động từ thường dùng</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><span class="tag-a"><strong>A – Answer</strong></span><br>(Trả lời trực diện)</td>
+            <td>Trả lời thẳng vào trọng tâm câu hỏi (Có/Không/Cái gì), tránh lặp lại y nguyên từ vựng của giám khảo.</td>
+            <td>
+              • <em>Well, to be honest, ...</em><br>
+              • <em>Actually, I'd say that ...</em><br>
+              • <em>I hail from ... / I've been living in ...</em><br>
+              • <em>If I had to choose, I'd say ...</em>
+            </td>
+            <td>Present Simple / Present Perfect (Continuous)</td>
+          </tr>
+          <tr>
+            <td><span class="tag-r"><strong>R – Reason</strong></span><br>(Giải thích lý do)</td>
+            <td>Nêu 1–2 nguyên nhân giải thích tại sao bạn thích, không thích hoặc lựa chọn như vậy.</td>
+            <td>
+              • <em>The main reason is that ...</em><br>
+              • <em>This is largely because / due to ...</em><br>
+              • <em>What appeals to me most is ...</em><br>
+              • <em>Since / As + S + V, ...</em>
+            </td>
+            <td>Present Simple / Present Perfect</td>
+          </tr>
+          <tr>
+            <td><span class="tag-e"><strong>E – Example</strong></span><br>(Ví dụ / Chi tiết)</td>
+            <td>Đưa ra một dẫn chứng cụ thể (địa điểm, con số, thói quen, kỷ niệm) để minh họa rõ nét.</td>
+            <td>
+              • <em>For instance, / For example, ...</em><br>
+              • <em>Specifically, ... / In fact, ...</em><br>
+              • <em>Take [X] as a prime example: ...</em><br>
+              • <em>Last semester / A while back, ...</em>
+            </td>
+            <td>Present Simple (thói quen) hoặc Past Simple (kỷ niệm)</td>
+          </tr>
+          <tr>
+            <td><span class="tag-alt"><strong>Alt – Alternative</strong></span><br>(Đối lập / Giả định)</td>
+            <td>Mở rộng thêm một ngoại lệ, mặt hạn chế, hoặc giả định nếu hoàn cảnh thay đổi.</td>
+            <td>
+              • <em>However, / That said, ...</em><br>
+              • <em>Having said that, ...</em><br>
+              • <em>On the flip side, ...</em><br>
+              • <em>If + S + V (hiện tại), S + will/might + V</em>
+            </td>
+            <td>First Conditional / Future / Modal verbs</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="card">
+      <h3>2. Bộ Từ Vựng Cốt Lõi Theo 10 Câu Hỏi Trong Bài Học</h3>
+      <p><strong>Nhóm 1 – Hometown &amp; Living (Câu 1–4):</strong></p>
+      <div>
+        <span class="vocab-pill">hail from (đến từ)</span>
+        <span class="vocab-pill">bustling metropolis (đô thị sầm uất)</span>
+        <span class="vocab-pill">laid-back pace of life (nhịp sống thư thái)</span>
+        <span class="vocab-pill">hospitable &amp; down-to-earth (hiếu khách &amp; chân chất)</span>
+        <span class="vocab-pill">cost of living (chi phí sinh hoạt)</span>
+        <span class="vocab-pill">traffic congestion (ùn tắc giao thông)</span>
+        <span class="vocab-pill">modern amenities (tiện ích hiện đại)</span>
+      </div>
+
+      <p style="margin-top:16px;"><strong>Nhóm 2 – Commuting &amp; Studies (Câu 5–7):</strong></p>
+      <div>
+        <span class="vocab-pill">daily commute (chặng đường đi học/đi làm)</span>
+        <span class="vocab-pill">mode of transport (phương tiện di chuyển)</span>
+        <span class="vocab-pill">rush hour (giờ cao điểm)</span>
+        <span class="vocab-pill">major in (học chuyên ngành)</span>
+        <span class="vocab-pill">hands-on experience (trải nghiệm thực tế)</span>
+        <span class="vocab-pill">heavy workload (khối lượng bài vở/công việc lớn)</span>
+        <span class="vocab-pill">career prospects (triển vọng nghề nghiệp)</span>
+      </div>
+
+      <p style="margin-top:16px;"><strong>Nhóm 3 – Travel &amp; Transport (Câu 8–10):</strong></p>
+      <div>
+        <span class="vocab-pill">broaden my horizons (mở mang tầm mắt)</span>
+        <span class="vocab-pill">immerse oneself in (đắm mình vào)</span>
+        <span class="vocab-pill">scenic landscapes (phong cảnh hữu tình)</span>
+        <span class="vocab-pill">off the beaten track (nơi ít khách du lịch)</span>
+        <span class="vocab-pill">on a tight schedule (lịch trình gấp rút)</span>
+        <span class="vocab-pill">stress-free journey (chuyến đi thoải mái)</span>
+        <span class="vocab-pill">bucket list (danh sách những nơi muốn đến)</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== BƯỚC 4: THỰC HÀNH 10 CÂU PART 1 ==================== -->
+  <section id="step4" class="step-section">
+    <div class="intro-card">
+      <h2>Bước 4: Thực hành Hỏi – Đáp Tốc Độ Cao (10 Câu Part 1 Chuẩn Giáo Trình)</h2>
+      <p>Thực hành trọn bộ <strong>10 câu hỏi Part 1</strong> chia theo 3 chủ đề: <strong>Hometown &amp; Living (Câu 1–4)</strong>, <strong>Commuting &amp; Studies (Câu 5–7)</strong> và <strong>Travel (Câu 8–10)</strong>. Học viên trả lời trong 25–35 giây theo khung <strong>A.R.E.A</strong>, sau đó mở câu mẫu để đối chiếu và tự kiểm tra lỗi chia thì + ending sounds.</p>
+    </div>
+
+    <div class="filter-bar">
+      <button class="filter-btn active" onclick="filterQuestions('all', this)">Tất cả 10 câu</button>
+      <button class="filter-btn" onclick="filterQuestions('Hometown', this)">1. Hometown &amp; Living (Câu 1–4)</button>
+      <button class="filter-btn" onclick="filterQuestions('Studies', this)">2. Commuting &amp; Studies (Câu 5–7)</button>
+      <button class="filter-btn" onclick="filterQuestions('Travel', this)">3. Travel (Câu 8–10)</button>
+    </div>
+
+    <div id="practiceQuestionsBox"></div>
+
+    <!-- Checklist sửa lỗi chia thì & Ending sounds -->
+    <div class="checklist-box">
+      <h3>Phiếu Kiểm Soát Lỗi Sau Khi Nói (Tenses &amp; Ending Sounds Checklist)</h3>
+      <label class="check-item">
+        <input type="checkbox">
+        <span><strong>1. Chia thì động từ (Verb Tenses):</strong> Dùng <em>Present Perfect (Continuous)</em> cho Câu 2 &amp; Câu 8 (<em>I've been living..., Yes, I have</em>), sau đó chuyển ngay sang <em>Past Simple</em> khi kể chi tiết (<em>I visited, I went, I studied</em>). Dùng <em>Present Simple</em> cho thói quen &amp; sở thích (Câu 1, 3, 4, 5, 6, 7, 9, 10).</span>
+      </label>
+      <label class="check-item">
+        <input type="checkbox">
+        <span><strong>2. Đuôi số nhiều &amp; ngôi thứ 3 số ít (-s / -es):</strong> Bật rõ âm cuối ở các từ khóa: <em>studie<strong>s</strong> /z/, countrie<strong>s</strong> /z/, landscape<strong>s</strong> /s/, flight<strong>s</strong> /s/, street<strong>s</strong> /s/, bus<strong>es</strong> /ɪz/, place<strong>s</strong> /ɪz/</em>.</span>
+      </label>
+      <label class="check-item">
+        <input type="checkbox">
+        <span><strong>3. Đuôi quá khứ &amp; tính từ (-ed):</strong> Phân biệt rõ 3 cách phát âm: /t/ (<em>relaxed, worked</em>), /d/ (<em>travelled, lived, stayed</em>), /ɪd/ (<em>located, crowded, visited</em>).</span>
+      </label>
+      <label class="check-item">
+        <input type="checkbox">
+        <span><strong>4. Phụ âm cuối đơn lẻ (Final Consonants):</strong> Không nuốt âm /t/, /d/, /k/, /s/, /v/ ở các từ: <em>ho<strong>me</strong> tow<strong>n</strong>, co<strong>st</strong>, fligh<strong>t</strong>, trai<strong>n</strong>, bi<strong>ke</strong>, li<strong>ve</strong>, mo<strong>ve</strong></em>.</span>
+      </label>
+    </div>
+  </section>
+</main>
+
+<script>
+const part1Questions = [
+  {
+    num: 1,
+    topic: "Hometown",
+    question: "Can you tell me a little bit about your home town / where you are from?",
+    cueA: "Nêu tên thành phố/tỉnh & vị trí địa lý (e.g., Can Tho, in the Mekong Delta).",
+    cueR: "Giải thích nét đặc trưng nổi bật (sông ngòi, nhịp sống thư thái, con người hiếu khách).",
+    cueE: "Nêu tên một địa danh hoặc đặc sản nổi tiếng (chợ nổi Cái Răng, bến Ninh Kiều...).",
+    cueAlt: "So sánh ngắn gọn với các đô thị lớn sầm uất như TP.HCM.",
+    sample: "Well, I'm originally from Can Tho, which is the heart of the Mekong Delta in southern Vietnam. Because it's situated along the Hau River, the city is famous for its peaceful waterways, lush fruit orchards, and friendly locals. For instance, Cai Rang Floating Market attracts hundreds of boats and tourists every morning. Although it's much quieter than a bustling metropolis like Ho Chi Minh City, it still offers plenty of modern conveniences."
+  },
+  {
+    num: 2,
+    topic: "Hometown",
+    question: "How long have you been living here/there?",
+    cueA: "Dùng thì Hiện tại hoàn thành (tiếp diễn) nêu chính xác số năm sinh sống.",
+    cueR: "Giải thích lý do gắn bó lâu dài (gia đình sinh sống tại đây, học tập/làm việc thuận tiện).",
+    cueE: "Đưa chi tiết cụ thể về quãng thời gian đi học hoặc sinh hoạt tại địa phương.",
+    cueAlt: "Nêu một ngoại lệ ngắn (từng đi du lịch/học tập ở nơi khác trong thời gian ngắn).",
+    sample: "I've been living there for my entire life, so it's been over twenty years now. The main reason I've stayed put is that my whole family is based there, and the cost of living is super reasonable. In fact, I completed both my high school and university education right in the city centre. Having said that, I did spend a few months abroad on an exchange programme, which made me appreciate my hometown even more."
+  },
+  {
+    num: 3,
+    topic: "Hometown",
+    question: "What do you like about living here/there?",
+    cueA: "Chọn 1–2 điểm thích nhất (nhịp sống dễ chịu & ẩm thực phong phú).",
+    cueR: "Giải thích vì sao điều đó giúp cuộc sống thoải mái, ít áp lực hơn.",
+    cueE: "Kể một thói quen thư giãn cụ thể vào cuối ngày hoặc cuối tuần.",
+    cueAlt: "Nêu một hạn chế nhỏ về lựa chọn giải trí về đêm để cân bằng ý.",
+    sample: "What I love most about living there is definitely the laid-back pace of life and affordable street food. Unlike bigger cities, people aren't always rushing around, so you rarely feel overwhelmed. For example, I love grabbing a cup of iced coffee by the riverfront in the late afternoon to unwind after work. On the flip side, the nightlife is a bit quiet, so there aren't many late-night entertainment venues."
+  },
+  {
+    num: 4,
+    topic: "Hometown",
+    question: "Is there anything you find difficult about living here/there?",
+    cueA: "Thừa nhận một điểm bất tiện (giao thông công cộng chưa phát triển hoặc ngập nước mùa mưa).",
+    cueR: "Giải thích khó khăn thực tế mà điều này gây ra cho việc đi lại.",
+    cueE: "Đưa ví dụ cụ thể vào giờ cao điểm hoặc những ngày mưa lớn.",
+    cueAlt: "Bày tỏ kỳ vọng tình hình sẽ sớm được cải thiện nhờ các dự án hạ tầng mới.",
+    sample: "If I had to point out one challenge, it would be the lack of an efficient public transport network. Because buses don't run very frequently, almost everyone relies on private motorbikes, which leads to congestion during rush hours. Last week, for instance, a sudden downpour flooded several main roads and doubled my commuting time. Hopefully, the local government will upgrade the drainage and bus systems soon."
+  },
+  {
+    num: 5,
+    topic: "Studies",
+    question: "How do you get to school/college/work?",
+    cueA: "Nêu phương tiện di chuyển hàng ngày (xe máy / xe buýt / đi bộ).",
+    cueR: "Giải thích ưu điểm của phương tiện đó (nhanh, chủ động giờ giấc, tiết kiệm).",
+    cueE: "Nêu thời gian di chuyển trung bình mỗi ngày (e.g., 15 minutes).",
+    cueAlt: "Nêu phương án thay thế khi thời tiết xấu (gọi xe công nghệ).",
+    sample: "I usually commute to work by motorbike, which is by far the most practical mode of transport here. I prefer riding a scooter because it gives me complete flexibility and allows me to navigate narrow alleys easily. Specifically, the journey only takes me about fifteen minutes each morning. However, whenever it rains heavily, I normally book a ride-hailing car instead so I don't arrive soaking wet."
+  },
+  {
+    num: 6,
+    topic: "Studies",
+    question: "Tell me a little bit about what you study.",
+    cueA: "Nêu tên ngành học / lĩnh vực đang theo đuổi và bậc học hiện tại.",
+    cueR: "Giải thích mục tiêu hoặc lý do chọn ngành học này.",
+    cueE: "Kể tên 1–2 môn học hoặc kỹ năng trọng tâm trong chương trình.",
+    cueAlt: "Nêu định hướng nghề nghiệp gắn với ngành học sau khi tốt nghiệp.",
+    sample: "I'm currently majoring in English Language Studies at university, and I'm in my final year. I chose this field because I've always been fascinated by cross-cultural communication and language teaching. For instance, my coursework covers everything from linguistics and translation to classroom teaching methodologies. After graduation, I plan to pursue a Master's degree to further specialize in applied linguistics."
+  },
+  {
+    num: 7,
+    topic: "Studies",
+    question: "What do you like about your studies? Is there anything you dislike?",
+    cueA: "Nêu rõ cả 2 vế: thích tính ứng dụng/thầy cô hỗ trợ, nhưng không thích áp lực thi cử.",
+    cueR: "Giải thích vì sao giờ học thực hành giúp tiếp thu tốt hơn lý thuyết suông.",
+    cueE: "Đưa ví dụ một hoạt động thuyết trình hoặc làm việc nhóm đáng nhớ.",
+    cueAlt: "Chuyển sang vế 2 (dislike): khối lượng bài tập dồn dập vào cuối kỳ.",
+    sample: "What I enjoy most about my studies is the interactive nature of the classes, as our lecturers encourage group discussions and real-world presentations. Last month, for example, we designed an interactive lesson plan from scratch, which was super rewarding. On the flip side, I really dislike the heavy workload during finals week, when multiple deadlines overlap and force me to stay up late."
+  },
+  {
+    num: 8,
+    topic: "Travel",
+    question: "Have you travelled to another country? (Which one?)",
+    cueA: "Trả lời Có/Không bằng Present Perfect, sau đó nêu tên quốc gia cụ thể.",
+    cueR: "Giải thích mục đích chuyến đi (du lịch, trao đổi sinh viên, thăm người thân).",
+    cueE: "Kể một trải nghiệm hoặc địa điểm ấn tượng nhất tại nước đó (dùng Past Simple).",
+    cueAlt: "Nêu tên một quốc gia khác muốn ghé thăm trong tương lai.",
+    sample: "Yes, I have—I actually travelled to Malaysia for a student exchange programme a couple of years ago. It was an eye-opening experience because I got to immerse myself in a diverse culture and practise English daily. For instance, I visited the Petronas Twin Towers in Kuala Lumpur and tried authentic local dishes like nasi lemak. Next on my travel list is South Korea, as I'd love to explore Seoul in autumn."
+  },
+  {
+    num: 9,
+    topic: "Travel",
+    question: "Do you enjoy travelling? Why? / Why not?",
+    cueA: "Khẳng định mức độ yêu thích việc đi du lịch (absolutely love travelling).",
+    cueR: "Nêu 2 lợi ích lớn nhất (xả stress sau công việc/học tập & mở mang kiến thức văn hóa).",
+    cueE: "Đưa ví dụ một chuyến đi ngắn ngày giúp bạn nạp lại năng lượng.",
+    cueAlt: "Thừa nhận một điểm bất tiện nhỏ (chi phí đắt đỏ vào mùa cao điểm).",
+    sample: "Yes, I'm a huge fan of travelling whenever my schedule permits. The primary reason is that it allows me to escape my daily routine, recharge my batteries, and broaden my horizons. For example, even a short weekend getaway to a coastal town like Vung Tau helps me feel completely refreshed. That said, travelling during peak holiday seasons can be a bit stressful due to inflated prices and crowded tourist spots."
+  },
+  {
+    num: 10,
+    topic: "Travel",
+    question: "What's your favourite form of travel? Why?",
+    cueA: "Chọn một phương tiện du lịch yêu thích nhất (tàu hỏa / máy bay / phượt xe máy).",
+    cueR: "Giải thích lý do chính (thoải mái ngắm cảnh, tiết kiệm thời gian hoặc tự do khám phá).",
+    cueE: "Đưa ví dụ một tuyến đường hoặc hành trình cụ thể.",
+    cueAlt: "Nêu trường hợp ngoại lệ khi bạn sẽ chọn phương tiện khác (nếu đi xa/gấp).",
+    sample: "Personally, travelling by train is my favourite way to get around when I'm on holiday. I love it because it's completely stress-free and lets me admire scenic landscapes along the route without worrying about traffic. For instance, taking the train along the central coast offers stunning views of mountains and beaches right outside the window. However, if I'm travelling long distances on a tight schedule, I'll definitely fly instead."
+  }
+];
+
+function showStep(stepId, btn) {
+  document.querySelectorAll('.step-section').forEach(s => s.classList.remove('active'));
+  document.querySelectorAll('.step-btn').forEach(b => b.classList.remove('active'));
+  document.getElementById(stepId).classList.add('active');
+  btn.classList.add('active');
+}
+
+function selectComparison(pairId, choice, cardEl) {
+  const parent = cardEl.parentElement;
+  parent.querySelectorAll('.option-card').forEach(c => {
+    c.classList.remove('selected-best', 'selected-weak');
+  });
+
+  const bestMap = { c1: 'B', c2: 'A', c3: 'B' };
+  if (choice === bestMap[pairId]) {
+    cardEl.classList.add('selected-best');
+  } else {
+    cardEl.classList.add('selected-weak');
+  }
+  document.getElementById('rev_' + pairId).style.display = 'block';
+}
+
+function renderPracticeQuestions(filterTopic) {
+  const box = document.getElementById('practiceQuestionsBox');
+  const filtered = filterTopic === 'all'
+    ? part1Questions
+    : part1Questions.filter(q => q.topic === filterTopic);
+
+  box.innerHTML = filtered.map(q => `
+    <div class="q-practice-card">
+      <div class="q-header">
+        <span class="q-topic-tag">Câu ${q.num} • ${q.topic}</span>
+      </div>
+      <p class="q-text">${q.num}. ${q.question}</p>
+      <div class="cue-grid">
+        <div><span class="tag-a"><strong>[A] Answer:</strong></span> ${q.cueA}</div>
+        <div><span class="tag-r"><strong>[R] Reason:</strong></span> ${q.cueR}</div>
+        <div><span class="tag-e"><strong>[E] Example:</strong></span> ${q.cueE}</div>
+        <div><span class="tag-alt"><strong>[Alt] Alternative:</strong></span> ${q.cueAlt}</div>
+      </div>
+      <button class="btn-toggle" onclick="toggleSample('samp_${q.num}', this)">Xem câu trả lời mẫu (Band 6.5+)</button>
+      <div class="sample-drawer" id="samp_${q.num}">
+        <p><strong>Model Response:</strong> <em>"${q.sample}"</em></p>
+      </div>
+    </div>
+  `).join('');
+}
+
+function filterQuestions(topic, btn) {
+  document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+  renderPracticeQuestions(topic);
+}
+
+function toggleSample(id, btn) {
+  const el = document.getElementById(id);
+  if (el.style.display === 'block') {
+    el.style.display = 'none';
+    btn.textContent = 'Xem câu trả lời mẫu (Band 6.5+)';
+  } else {
+    el.style.display = 'block';
+    btn.textContent = 'Ẩn câu trả lời mẫu';
+  }
+}
+
+function toggleAllModelColors(show) {
+  document.querySelectorAll('.model-speech .area-seg').forEach(seg => {
+    if (show) {
+      seg.classList.add('revealed');
+    } else {
+      seg.classList.remove('revealed');
+    }
+  });
+}
+
+renderPracticeQuestions('all');
+</script>
+</body>
+</html>
